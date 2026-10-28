@@ -1,19 +1,10 @@
 Trabajo practico de Aprendizaje de Máquina - CEIA UBA
 
 
-
-
-
-tp\_ApMaq.ipynb: notebook principal
-
-
-
-Dataset: Rain in Australia, Kaggle
-
+Dataset: Dataset de clasificación estelar, Kaggle
 
 
 Integrantes:
-
 
 
 Jorge Mariano Gonzalez
