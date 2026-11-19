@@ -34,6 +34,6 @@ pip install -r requirements.txt
 jupyter notebook tp_ApMaq.ipynb
 ```
 
-En Colab alcanza con `!pip install -r requirements.txt` o con subir el CSV a `data/`.
+El notebook importa funciones de `src/`, así que hay que correrlo desde la carpeta del repo. En Colab: clonar el repo (`!git clone ...`), `%cd` a la carpeta, `!pip install -r requirements.txt` y subir el CSV a `data/`.
 
 Probado con Python 3.13.
