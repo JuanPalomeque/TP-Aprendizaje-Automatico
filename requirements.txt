@@ -7,3 +7,5 @@ imbalanced-learn==0.14.2
 kagglehub[pandas-datasets]==1.0.3
 jupyter
 ipykernel==7.4.0
+xgboost==3.4.1
+optuna==5.1.0
